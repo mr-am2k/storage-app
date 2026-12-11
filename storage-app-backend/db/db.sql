@@ -16,8 +16,7 @@ CREATE TABLE employees (
         dismissal_date DATE NULL
 );
 
-INSERT INTO employees (first_name, last_name, phone_number, address, email, employment_date)
-VALUES ('Admin', 'User', '060000000', 'Example Street 1', 'admin@example.com', '2022-12-12')
+-- No seed rows here. Development data is created by a separate generator.
 
 --Creating table for users that use employee id as reference for one to one relationship
 CREATE TABLE users (
@@ -27,8 +26,6 @@ CREATE TABLE users (
         role VARCHAR(255) NOT NULL
 );
 
-INSERT INTO users (employee_id, username, password, role)
-VALUES (1, 'admin', crypt('CHANGE_ME_DEV_PASSWORD',gen_salt('bf', 10)), 'ADMIN')
 
 --Creating table for suppliers 
 CREATE TABLE suppliers (
