@@ -1,5 +1,5 @@
-import { EN_STRINGS } from 'translation/en';
-import { VALIDATION } from 'util/constants';
+import { EN_STRINGS } from '../translation/en';
+import { VALIDATION } from '../util/constants';
 
 export const validate = (cardNumber: string) => {
   if (cardNumber.length !== VALIDATION.CARD_NUMBER_REQUIRED_LENGTH) {
