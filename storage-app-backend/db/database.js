@@ -1,11 +1,11 @@
 const { Client } = require('pg')
 
 const client = new Client({
-  host: 'localhost',
-  port: 5432,
-  user: 'postgres',
+  host: process.env.POSTGRES_HOST || 'localhost',
+  port: Number(process.env.POSTGRES_PORT || 5432),
+  user: process.env.POSTGRES_USER || 'postgres',
   password: process.env.POSTGRES_PASSWORD,
-  database: 'storage',
+  database: process.env.POSTGRES_DB || 'storage',
 });
 
 module.exports = client
